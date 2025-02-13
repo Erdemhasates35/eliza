@@ -1,0 +1,26 @@
+{
+    "name": "@elizaos/plugin-handshake",
+    "version": "0.25.6-alpha.1",
+    "main": "dist/index.js",
+    "type": "module",
+    "types": "dist/index.d.ts",
+    "dependencies": {
+        "@elizaos/core": "workspace:*",
+        "handshake": "/Users/eidoo/Desktop/work/substancelabs/handshake"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "1.5.3",
+        "tsup": "^8.3.5"
+    },
+    "scripts": {
+        "build": "tsup --format esm --dts",
+        "dev": "tsup --format esm --dts --watch",
+        "lint": "biome check src/",
+        "lint:fix": "biome check --apply src/",
+        "format": "biome format src/",
+        "format:fix": "biome format --write src/"
+    },
+    "publishConfig": {
+        "access": "public"
+    }
+}
